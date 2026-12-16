@@ -1,6 +1,6 @@
 ---
 name: store-briefing
-description: Check on the merchant's PageFly store: what needs attention now (A/B test results, pages or funnels losing visitors, drafts left unpublished, the next step of a campaign, sections visitors never reach). Use for a daily or weekly check, a report or a meeting prep, and when the merchant asks to be checked on regularly.
+description: "Check on the merchant's PageFly store: what needs attention now (A/B test results, pages or funnels losing visitors, drafts left unpublished, the next step of a campaign, sections visitors never reach). Use for a daily or weekly check, a report or a meeting prep, and when the merchant asks to be checked on regularly."
 ---
 
 # PageFly store briefing

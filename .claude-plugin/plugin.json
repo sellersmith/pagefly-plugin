@@ -16,5 +16,6 @@
     "ecommerce",
     "store briefing"
   ],
-  "privacyPolicyUrl": "https://pagefly.io/pages/privacy-policy"
+  "privacyPolicyUrl": "https://pagefly.io/pages/privacy-policy",
+  "icon": ".claude-plugin/icon.png"
 }
