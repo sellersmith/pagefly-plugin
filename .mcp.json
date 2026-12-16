@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "PageFly": {
+      "type": "http",
+      "url": "https://apps.pagefly.io/mcp"
+    }
+  }
+}

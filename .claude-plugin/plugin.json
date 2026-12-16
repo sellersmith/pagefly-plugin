@@ -1,0 +1,20 @@
+{
+  "name": "pagefly",
+  "version": "1.2.0",
+  "description": "Build your Shopify store and sales funnels with AI. Create, preview, and improve PageFly pages in ChatGPT and Claude.",
+  "author": {
+    "name": "SellerSmith",
+    "url": "https://pagefly.io"
+  },
+  "homepage": "https://pagefly.io",
+  "license": "LicenseRef-PageFly-Proprietary",
+  "keywords": [
+    "pagefly",
+    "shopify",
+    "page builder",
+    "landing page",
+    "ecommerce",
+    "store briefing"
+  ],
+  "privacyPolicyUrl": "https://pagefly.io/pages/privacy-policy"
+}

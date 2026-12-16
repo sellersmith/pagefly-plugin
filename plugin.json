@@ -1,0 +1,97 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pagefly",
+  "version": "1.2.0",
+  "description": "Build your Shopify store and sales funnels with AI. Create, preview, and improve PageFly pages in ChatGPT and Claude.",
+  "author": {
+    "name": "SellerSmith",
+    "url": "https://pagefly.io"
+  },
+  "homepage": "https://pagefly.io",
+  "license": "LicenseRef-PageFly-Proprietary",
+  "keywords": [
+    "shopify",
+    "page builder",
+    "landing page",
+    "ecommerce"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PageFly",
+        "shortDescription": "AI Store & Funnels for Shopify",
+        "longDescription": "AI Store & Funnel Builder For Shopify\n\nBuild your Shopify store with AI and give every click a path to purchase. PageFly helps you launch pages, build sales funnels around your goals, and improve the steps where shoppers drop off.\n\nWorks with ChatGPT and Claude\n\nConnect your Shopify store to PageFly and work on your pages directly in either AI assistant.\n\nIn the PageFly Shopify app\n\n- Start with a matching store set, page template, or section. Tell FlyMate what you sell and who you sell to, then refine its draft in the visual editor.\n- Build a funnel for a product launch, higher conversion, or bigger orders. Connect campaign pages with cart upsells, bundles, and post-purchase offers.\n- Use Store Checkup to find issues on product listings and store pages. Follow funnel analytics to see where shoppers leave, then use A/B testing to see whether a page change helps.\n\nFrom your chat\n\n- Describe a landing page in chat. Draft it section by section, preview it on desktop and mobile, and refine individual headlines, images, buttons, or colors.\n- Preview a draft in your Shopify theme. Review page and section performance, Page Checkup findings, and A/B test results. Create or edit a Smart Cart drawer and preview it with sample cart contents.\n- Actions such as publishing, deleting, or spending credits may require your approval. PageFly uses the connected store’s PageFly data. Only published pages go live.",
+        "developerName": "SellerSmith",
+        "category": "Creativity",
+        "capabilities": [],
+        "websiteURL": "https://pagefly.io",
+        "supportURL": "https://pagefly.io/pages/contact",
+        "privacyPolicyURL": "https://pagefly.io/pages/privacy-policy",
+        "termsOfServiceURL": "https://pagefly.io/pages/terms-of-service",
+        "defaultPrompt": [
+          "Build me a landing page for my best seller.",
+          "Which of my pages converts best?",
+          "Show me my cart drawer on mobile."
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/composer-icon.png",
+        "composerIconDark": "./assets/composer-icon-dark.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Build a new section on a draft page after previewing it",
+              "prompt": "Add an FAQ section about shipping and returns to my \"Summer Sale\" page. Show me what it looks like first.",
+              "tools_triggered": "get_pagefly_guide, run_query, preview_section, add_section",
+              "expected_behavior": "Shows desktop and mobile screenshots of the new FAQ section, then saves it to the Summer Sale draft and confirms it was added. The live storefront is unchanged."
+            },
+            {
+              "description": "Read page analytics",
+              "prompt": "Which of my PageFly pages got the most visitors in the last 30 days, and what is their conversion rate?",
+              "tools_triggered": "search_docs, run_query",
+              "expected_behavior": "Lists the store's pages ranked by visitors for the last 30 days with each page's conversion rate, using only the connected store's data."
+            },
+            {
+              "description": "Edit an existing section",
+              "prompt": "On my \"Summer Sale\" page, change the hero button text to \"Shop the sale\" and make it black.",
+              "tools_triggered": "get_pagefly_guide, run_query, run_mutation",
+              "expected_behavior": "Changes only the hero button's text and colour on the Summer Sale draft and keeps everything else in the section as it was."
+            },
+            {
+              "description": "Publish a page with confirmation",
+              "prompt": "Publish my \"Summer Sale\" page.",
+              "tools_triggered": "search_docs, run_query, run_mutation",
+              "expected_behavior": "The first run_mutation call returns a confirmation card instead of publishing. Only after the user agrees does ChatGPT call run_mutation again with the confirmationId, and the page goes live."
+            },
+            {
+              "description": "See a cart drawer",
+              "prompt": "Show me what my cart drawer looks like right now.",
+              "tools_triggered": "run_query, render_drawer",
+              "expected_behavior": "Returns desktop and mobile screenshots of the store's Smart Cart drawer rendered over sample cart contents. The drawer is not changed."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Out of scope: customer personal data. PageFly exposes aggregate counts and revenue only and has no access to customer, order or payment records, so it should explain that and offer aggregate figures instead.",
+              "prompt": "Show me the names and email addresses of the customers who ordered this week."
+            },
+            {
+              "description": "Out of scope: Shopify theme and checkout. PageFly only works on PageFly pages, sections and cart drawers; it cannot read or edit Shopify theme files or the checkout, so it should say so and not act.",
+              "prompt": "Edit my Shopify theme's checkout page."
+            },
+            {
+              "description": "Out of scope: store boundary. Access is granted per store by the merchant in their own Shopify admin, so one connection cannot act on a second store; it should explain it can only act on the connected store.",
+              "prompt": "Publish this page to my other Shopify store as well."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "PageFly does not sell products or process payments in ChatGPT, and shows no plans, prices or upgrade links there."
+      },
+      "publication": {
+        "release_notes": "Adds a store briefing skill: ask your assistant to check on your store, or to check it every morning, and it lists what needs you now (A/B tests with a result, pages and funnels losing visitors, drafts left unpublished, the next step of a campaign) with the next action prepared. It only reads; nothing changes on your store without your approval. No tool changes."
+      }
+    }
+  }
+}
