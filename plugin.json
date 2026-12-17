@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pagefly",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Build your Shopify store and sales funnels with AI. Create, preview, and improve PageFly pages in ChatGPT and Claude.",
   "author": {
     "name": "SellerSmith",
@@ -87,7 +87,7 @@
         "commerce_description": "PageFly does not sell products or process payments in ChatGPT, and shows no plans, prices or upgrade links there."
       },
       "publication": {
-        "release_notes": "Adds a store briefing skill: ask your assistant to check on your store, or to check it every morning, and it lists what needs you now (A/B tests with a result, pages and funnels losing visitors, drafts left unpublished, the next step of a campaign) with the next action prepared. It only reads; nothing changes on your store without your approval. No tool changes."
+        "release_notes": "The store briefing skill is now store watch, and it also looks at the PageFly features your store already has but does not use: it suggests one at a time with your store's own numbers, and when you say yes it prepares what it can and asks before anything is created or turned on. Nothing changes on your store without your approval. No tool changes."
       }
     }
   }

@@ -1,6 +1,6 @@
-# PageFly store briefing
+# PageFly store watch
 
-Lets your AI assistant check on your PageFly store for you: A/B tests that reached a result, pages and funnels losing visitors, drafts left unpublished, the next step of a campaign, and sections visitors never scroll to. Each finding comes with the next step already prepared.
+Lets your AI assistant check on your PageFly store for you: A/B tests that reached a result, pages and funnels losing visitors, drafts left unpublished, the next step of a campaign, sections visitors never scroll to, and PageFly features your store already has but does not use yet. Each finding comes with the next step already prepared.
 
 **How to use it.** Install the plugin, connect PageFly when asked, then ask "check on my store", or ask the assistant to check every morning or week using its scheduling feature. Nothing changes on your store without your approval.
 
