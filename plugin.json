@@ -32,10 +32,7 @@
           "Build me a landing page for my best seller.",
           "Which of my pages converts best?",
           "Show me my cart drawer on mobile."
-        ],
-        "logo": "./assets/logo.png",
-        "composerIcon": "./assets/composer-icon.png",
-        "composerIconDark": "./assets/composer-icon-dark.png"
+        ]
       },
       "review": {
         "test_cases": {

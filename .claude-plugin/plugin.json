@@ -17,7 +17,6 @@
     "store briefing"
   ],
   "privacyPolicyUrl": "https://pagefly.io/pages/privacy-policy",
-  "icon": ".claude-plugin/icon.png",
   "displayName": "PageFly",
   "termsOfServiceUrl": "https://pagefly.io/pages/terms-of-service"
 }
