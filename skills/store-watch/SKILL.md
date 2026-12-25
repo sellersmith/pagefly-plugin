@@ -5,11 +5,7 @@ description: "Watches the merchant's PageFly store, says what to do next, and pr
 
 # PageFly store watch
 
-Use PageFly's `run_query` tool. Where it takes a GraphQL `query`, send the query below. Where it takes an `operation`, send `operation: storeBriefing` and `select: items { id kind urgency title detail since subjectId nextStep } notChecked`.
-
-```graphql
-query { storeBriefing { checkedAt items { id kind urgency title detail since subjectId nextStep } notChecked } }
-```
+Use PageFly's `run_query` tool. Where it takes a GraphQL `query`, send `query { storeBriefing { checkedAt items { id kind urgency title detail since subjectId nextStep } notChecked } }`. Where it takes an `operation`, send `operation: storeBriefing` and `select: items { id kind urgency title detail since subjectId nextStep } notChecked`.
 
 It starts no scan, calls no model and changes nothing, so it is safe to run on every check.
 
